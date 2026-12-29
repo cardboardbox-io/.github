@@ -24,4 +24,4 @@ Website: [cardboardbox.io](https://cardboardbox.io)
 
 ## Bring us a problem
 
-Tell us what's stuck at [cardboardbox.io](https://cardboardbox.io).
+Tell us what's stuck at [hello@cardboardbox.io](mailto:hello@cardboardbox.io) or [cardboardbox.io](https://cardboardbox.io).
