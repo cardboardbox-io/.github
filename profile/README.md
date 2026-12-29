@@ -2,15 +2,15 @@
 
 **Problems, unpacked.**
 
-cardboardbox.io is a small problem-solving company. We untangle the systems a business runs on, clear out the busywork, and build small, well-made software, with the patience of a kid who has a big empty box and a whole afternoon.
+cardboardbox.io does open source work on interesting or fun problems of our choosing. We pick a problem because it's worth solving or fun to solve, build small, well-made software for it, and leave all of it out in the open, with the patience of a kid who has a big empty box and a whole afternoon.
 
 Website: [cardboardbox.io](https://cardboardbox.io)
 
-## What we do
+## What we pick
 
-- **Untangle:** APIs, events and integrations that finally agree with each other.
-- **Automate:** repetitive work off people's desks, and systems ready for AI to help.
-- **Build:** small, sturdy software, from home-server services to apps on the TV.
+- **Interesting:** problems that make us curious, like systems that should talk to each other and don't.
+- **Fun:** things that make people smile, like a train-station departure board on your TV.
+- **Open:** the code, the notes and the wrong turns all live here on GitHub.
 
 ## On the workbench
 
@@ -22,6 +22,6 @@ Website: [cardboardbox.io](https://cardboardbox.io)
 - Small pieces that do one thing well
 - Notes a person can actually follow
 
-## Bring us a problem
+## Say hello
 
-Tell us what's stuck at [cardboardbox.io](https://cardboardbox.io).
+Got a problem you think we'd enjoy, or a fix for one of ours? Open an issue or a pull request, or write to [hello@cardboardbox.io](mailto:hello@cardboardbox.io).
